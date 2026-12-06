@@ -17,4 +17,4 @@ Bu projede, Brezilya'nın önde gelen pazaryerlerinden Olist'e ait yaklaşık 10
 
 ## Depo İçeriği
 * `olist_analiz.sql`: Veri keşfi ve iş sorularına yanıt veren SQL sorguları
-* `olist_dashboard.pbix`: İnteraktif Power BI çalışma dosyası
+* `olist_dashboard.pdf`: İnteraktif Power BI rapor çıktısı
